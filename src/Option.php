@@ -90,7 +90,7 @@ class Option
         if (! self::$service instanceof OptionService) {
             if (class_exists(\Pollora\Support\Facades\Option::class)) {
                 trigger_error(
-                    'Using Pollora\Option\Option directly is not recommended when the Pollora framework is available. '
+                    'Using '.self::class.' directly is not recommended when the Pollora framework is available. '
                     .'Use the Pollora\Support\Facades\Option facade instead for DI container support.',
                     E_USER_NOTICE
                 );
